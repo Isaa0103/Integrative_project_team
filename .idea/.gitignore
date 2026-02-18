@@ -1,0 +1,12 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+### ignored files ###
+compiler.xml
+jarRepositories.xml
+misc.xml
+vcs.xml
+
+## intellij idea ###
+.idea/
